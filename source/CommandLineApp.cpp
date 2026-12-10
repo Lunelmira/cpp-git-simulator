@@ -260,7 +260,7 @@ void CommandLineApp::handleGitCommand(const std::vector<std::string>& tokens) {
 void CommandLineApp::run() {
     std::string line;
     while (true) {
-        std::cout << "> ";
+        std::cout << "$ ";
         if (!std::getline(std::cin, line)) {
             break;
         }
