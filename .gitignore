@@ -1,0 +1,10 @@
+*.o
+*.obj
+*.exe
+*.out
+git_sim
+build/
+cmake-build-*/
+.vscode/
+.idea/
+*.user
